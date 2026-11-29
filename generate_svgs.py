@@ -259,14 +259,14 @@ w("radar.svg", svg(620, 440, body, defs))
 defs = '<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
 body = ""
 for i, (t, c) in enumerate([("Build to understand.", CY), ("Experiment to discover.", VI), ("Engineer to solve.", PK)]):
-    y = 38 + i * 36; b = i * 0.7
+    y = 126 + i * 36; b = i * 0.7
     body += (f'<text x="450" y="{y}" text-anchor="middle" font-size="27" font-weight="800" fill="{c}" filter="url(#glow)" opacity="0">{t}'
              f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="9s" begin="{b}s" repeatCount="indefinite"/>'
              f'<animateTransform attributeName="transform" type="translate" values="0 14;0 0;0 0;0 -10" keyTimes="0;.15;.85;1" dur="9s" begin="{b}s" repeatCount="indefinite"/></text>')
 
 # Shared running track for the three pixel pets.
-body += '<path d="M0 201 H900" stroke="#64748b" stroke-width="1" opacity=".35"/>'
-body += ('''<g transform="translate(0 110)">
+body += '<path d="M0 91 H900" stroke="#64748b" stroke-width="1" opacity=".35"/>'
+body += ('''<g transform="translate(0 0)">
   <!-- Running cat -->
   <g>
     <animateTransform attributeName="transform" type="translate" from="-100 0" to="1000 0" dur="9s" repeatCount="indefinite"/>
