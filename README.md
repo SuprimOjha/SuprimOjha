@@ -10,7 +10,6 @@
 
 <br/><br/>
 
-[![Nepal Committers](https://user-badge.committers.top/nepal/suprimojha.svg)](https://committers.top/nepal)
 
 <img src="assets/birds-sky.svg" width="100%" alt="Birds flying at dusk"/>
 
