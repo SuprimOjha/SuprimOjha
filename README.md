@@ -26,9 +26,6 @@ $\color{#F472B6}{\textsf{\textbf{emerging technologies}}}$.
 
 I like taking complex systems apart, exploring unfamiliar tools, and turning independent learning into practical solutions.
 
-> [!TIP]
-> 🧭 **Right now I'm exploring:** systems programming · machine learning · autonomous agents · robotics · simulation · scientific computing
-
 <div align="center">
 <img src="assets/terminal.svg" width="80%" alt="Animated terminal"/>
 </div>
