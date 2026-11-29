@@ -66,15 +66,6 @@ I like taking complex systems apart, exploring unfamiliar tools, and turning ind
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## SVG Generator
-
-The animated profile graphics are generated with [`generate_svgs.py`](generate_svgs.py).
-
-Run it from the repository root to regenerate the SVG assets in `assets/`:
-
-```bash
-python generate_svgs.py
-```
 
 <div align="center"><img src="assets/title-github.svg" width="100%" alt="GitHub stats"/></div>
 
