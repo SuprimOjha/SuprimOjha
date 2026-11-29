@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="110" viewBox="0 0 900 110">
+  <rect width="900" height="110" fill="none"/>
+  <path d="M0 91 H900" stroke="#64748b" stroke-width="1" opacity=".35"/>
+
+  <!-- Running cat -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      from="-100 0" to="1000 0" dur="9s" repeatCount="indefinite"/>
+    <g fill="#94a3b8">
+      <rect x="20" y="55" width="34" height="23" rx="8"/>
+      <rect x="42" y="44" width="23" height="23" rx="7"/>
+      <path d="M45 47 L46 35 L54 44 Z"/>
+      <path d="M57 44 L65 34 L66 49 Z"/>
+      <rect x="15" y="51" width="8" height="5" rx="3"/>
+      <path d="M20 58 Q0 43 8 36" fill="none" stroke="#94a3b8"
+        stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g fill="#64748b">
+      <rect x="27" y="74" width="6" height="13">
+        <animate attributeName="y" values="74;81;74" dur=".3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="45" y="74" width="6" height="13">
+        <animate attributeName="y" values="81;74;81" dur=".3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Running dog -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      from="-250 0" to="1000 0" dur="8s" repeatCount="indefinite"/>
+    <g fill="#c08457">
+      <rect x="20" y="55" width="38" height="23" rx="7"/>
+      <rect x="49" y="46" width="23" height="22" rx="7"/>
+      <path d="M50 49 Q35 35 42 55"/>
+      <rect x="67" y="55" width="9" height="6" rx="3"/>
+      <path d="M20 58 Q5 44 10 39" fill="none" stroke="#c08457"
+        stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g fill="#a16207">
+      <rect x="28" y="74" width="6" height="13">
+        <animate attributeName="y" values="74;81;74" dur=".25s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="49" y="74" width="6" height="13">
+        <animate attributeName="y" values="81;74;81" dur=".25s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Running rabbit -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      from="-400 0" to="1000 0" dur="10s" repeatCount="indefinite"/>
+    <g fill="#cbd5e1">
+      <rect x="20" y="55" width="34" height="24" rx="9"/>
+      <rect x="47" y="45" width="22" height="22" rx="8"/>
+      <rect x="49" y="23" width="7" height="25" rx="4"
+        transform="rotate(-12 52 35)"/>
+      <rect x="60" y="24" width="7" height="24" rx="4"
+        transform="rotate(12 63 36)"/>
+      <circle cx="20" cy="63" r="6"/>
+    </g>
+    <g fill="#94a3b8">
+      <rect x="27" y="74" width="6" height="13">
+        <animate attributeName="y" values="74;81;74" dur=".28s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="47" y="74" width="6" height="13">
+        <animate attributeName="y" values="81;74;81" dur=".28s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
