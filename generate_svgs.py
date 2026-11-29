@@ -1,6 +1,6 @@
 import os, random, math, html
 
-OUT = "/mnt/user-data/outputs/readme-kit"
+OUT = os.path.dirname(os.path.abspath(__file__))
 A = OUT + "/assets"
 os.makedirs(A, exist_ok=True)
 FONT = "font-family=\"'JetBrains Mono','Fira Code',Consolas,Menlo,monospace\""
