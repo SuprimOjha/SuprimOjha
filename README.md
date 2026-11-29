@@ -1,4 +1,3 @@
-[![committers.top badge](https://user-badge.committers.top/nepal/suprimojha.svg)](https://user-badge.committers.top/nepal/suprimojha)
 
 # Suprim Ojha
 
