@@ -86,6 +86,5 @@ I like taking complex systems apart, exploring unfamiliar tools, and turning ind
 
 <img src="assets/footer-waves.svg" width="100%" alt=""/>
 
-<img src="assets/running-pets.svg" width="100%" alt="Pixel pets running"/>
 
 </div>
