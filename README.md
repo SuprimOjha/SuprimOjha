@@ -9,6 +9,4 @@
   <img src="https://img.shields.io/badge/Open%20Source-Contributor-purple?style=for-the-badge&logo=opensourceinitiative" />
   <img src="https://img.shields.io/badge/Builder-Innovator-blue?style=for-the-badge&logo=githubsponsors" />
 </p>
-<p align="center">
-  <img src="assets/github-stats.svg" alt="Lifetime GitHub contribution statistics" />
-</p>
+
