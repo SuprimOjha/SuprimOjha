@@ -13,7 +13,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "SuprimOjha")
-TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+TOKEN = os.environ.get("GH_STATS_TOKEN") or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 OUTPUT = Path("assets/github-stats.svg")
 API_URL = "https://api.github.com/graphql"
 
