@@ -22,7 +22,7 @@ jobs:
 
       - name: Generate lifetime statistics
         env:
-          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          GH_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
           GITHUB_USERNAME: SuprimOjha
         run: python scripts/generate_stats.py
 
