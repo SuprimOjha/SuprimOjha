@@ -1,4 +1,5 @@
-  [![committers.top badge](https://user-badge.committers.top/nepal_public/SuprimOjha.svg)](https://user-badge.committers.top/nepal_public/SuprimOjha)
+  [![committers.top badge](https://user-badge.committers.top/nepal/SuprimOjha.svg)](https://user-badge.committers.top/nepal/SuprimOjha)
+
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=SuprimOjha&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" />
   <img src="https://img.shields.io/github/followers/SuprimOjha?label=FOLLOWERS&style=for-the-badge&color=blue" />
